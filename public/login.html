@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Iniciar sesión - Instrumentos Musicales</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="tarjeta-formulario">
+    <h2>Iniciar sesión</h2>
+    <form id="formLogin">
+      <label for="correo">Correo</label>
+      <input type="email" id="correo" required>
+
+      <label for="clave">Contraseña</label>
+      <input type="password" id="clave" required>
+
+      <button type="submit" class="boton-principal">Ingresar</button>
+    </form>
+    <p id="mensaje" class="mensaje"></p>
+    <p class="enlace-secundario">¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

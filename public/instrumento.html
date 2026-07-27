@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Catálogo de Instrumentos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Catálogo de Instrumentos</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <button id="btnNuevo">+ Nuevo instrumento</button>
+      <button id="btnCerrarSesion">Cerrar sesión</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="controles">
+      <input type="text" id="buscador" placeholder="Buscar por nombre...">
+      <select id="filtroFamilia">
+        <option value="">Todas las familias</option>
+        <option value="Cuerda">Cuerda</option>
+        <option value="Viento">Viento</option>
+        <option value="Percusión">Percusión</option>
+        <option value="Teclado">Teclado</option>
+        <option value="Electrónico">Electrónico</option>
+      </select>
+    </div>
+
+    <p id="mensajeLista" class="mensaje"></p>
+    <div class="rejilla-tarjetas" id="rejillaInstrumentos"></div>
+  </main>
+
+  <dialog id="dialogoFormulario">
+    <div class="tarjeta-formulario">
+      <h2 id="tituloFormulario">Nuevo instrumento</h2>
+      <form id="formInstrumento">
+        <input type="hidden" id="instrumentoId">
+
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" required>
+
+        <label for="paisOrigen">País de origen</label>
+        <input type="text" id="paisOrigen" required>
+
+        <label for="region">Región</label>
+        <input type="text" id="region">
+
+        <label for="familia">Familia</label>
+        <select id="familia" required>
+          <option value="Cuerda">Cuerda</option>
+          <option value="Viento">Viento</option>
+          <option value="Percusión">Percusión</option>
+          <option value="Teclado">Teclado</option>
+          <option value="Electrónico">Electrónico</option>
+        </select>
+
+        <label for="materialPrincipal">Material principal</label>
+        <input type="text" id="materialPrincipal">
+
+        <label for="formaGeneralUso">Forma general de uso</label>
+        <input type="text" id="formaGeneralUso">
+
+        <label for="sonidoCaracteristico">Sonido característico</label>
+        <input type="text" id="sonidoCaracteristico">
+
+        <label for="antiguedadEstimada">Antigüedad estimada</label>
+        <input type="text" id="antiguedadEstimada">
+
+        <label for="imagenUrl">URL de imagen</label>
+        <input type="url" id="imagenUrl">
+
+        <button type="submit" class="boton-principal">Guardar</button>
+      </form>
+      <p id="mensajeFormulario" class="mensaje"></p>
+      <p class="enlace-secundario"><a href="#" id="btnCancelar">Cancelar</a></p>
+    </div>
+  </dialog>
+
+  <script src="js/instrumento.js"></script>
+</body>
+</html>

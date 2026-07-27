@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro - Instrumentos Musicales</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="tarjeta-formulario">
+    <h2>Crear cuenta</h2>
+    <form id="formRegistro">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" required>
+
+      <label for="correo">Correo</label>
+      <input type="email" id="correo" required>
+
+      <label for="clave">Contraseña</label>
+      <input type="password" id="clave" required minlength="6">
+
+      <label for="confirmarClave">Confirmar contraseña</label>
+      <input type="password" id="confirmarClave" required minlength="6">
+
+      <button type="submit" class="boton-principal">Registrarse</button>
+    </form>
+    <p id="mensaje" class="mensaje"></p>
+    <p class="enlace-secundario">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+  </div>
+
+  <script src="js/registro.js"></script>
+</body>
+</html>

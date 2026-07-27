@@ -1,0 +1,324 @@
+:root {
+  --color-fondo: #18181b;
+  --color-superficie: #232326;
+  --color-superficie-hover: #2d2d31;
+  --color-primario: #3b82f6;
+  --color-primario-hover: #2563eb;
+  --color-texto: #f4f4f5;
+  --color-texto-secundario: #a1a1aa;
+  --color-borde: #3f3f46;
+  --color-error: #ef4444;
+  --color-exito: #22c55e;
+
+  --radio: 12px;
+  --transicion: .25s ease;
+  --sombra: 0 10px 30px rgba(0,0,0,.35);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Segoe UI",sans-serif;
+    background:var(--color-fondo);
+    color:var(--color-texto);
+    line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+    background:#202024;
+    border-bottom:1px solid var(--color-borde);
+    padding:18px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+header h1{
+    font-size:1.5rem;
+    font-weight:600;
+    letter-spacing:.5px;
+}
+
+header nav{
+    display:flex;
+    gap:12px;
+}
+
+header nav a,
+header nav button{
+    color:var(--color-texto);
+    text-decoration:none;
+    background:none;
+    border:1px solid var(--color-borde);
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:var(--transicion);
+}
+
+header nav a:hover,
+header nav button:hover{
+    background:var(--color-superficie-hover);
+    border-color:var(--color-primario);
+}
+
+/* MAIN */
+
+main{
+    width:min(1150px,92%);
+    margin:40px auto;
+}
+
+/* FORMULARIOS */
+
+.tarjeta-formulario{
+    width:min(450px,100%);
+    margin:50px auto;
+    background:var(--color-superficie);
+    padding:35px;
+    border-radius:var(--radio);
+    border:1px solid var(--color-borde);
+    box-shadow:var(--sombra);
+}
+
+.tarjeta-formulario h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+label{
+    display:block;
+    margin:18px 0 8px;
+    font-size:.92rem;
+    color:var(--color-texto-secundario);
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px 14px;
+    background:#2a2a2f;
+    color:var(--color-texto);
+    border:1px solid var(--color-borde);
+    border-radius:8px;
+    font-size:15px;
+    transition:var(--transicion);
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#71717a;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:var(--color-primario);
+    box-shadow:0 0 0 3px rgba(59,130,246,.15);
+}
+
+/* BOTÓN PRINCIPAL */
+
+.boton-principal{
+    width:100%;
+    margin-top:25px;
+    padding:13px;
+    border:none;
+    border-radius:8px;
+    background:var(--color-primario);
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:var(--transicion);
+}
+
+.boton-principal:hover{
+    background:var(--color-primario-hover);
+}
+
+/* MENSAJES */
+
+.enlace-secundario{
+    text-align:center;
+    margin-top:18px;
+}
+
+.enlace-secundario a{
+    color:var(--color-primario);
+}
+
+.mensaje{
+    margin-top:15px;
+    text-align:center;
+}
+
+.mensaje.error{
+    color:var(--color-error);
+}
+
+.mensaje.exito{
+    color:var(--color-exito);
+}
+
+/* CONTROLES */
+
+.controles{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+
+    background:var(--color-superficie);
+    border:1px solid var(--color-borde);
+    padding:18px;
+    border-radius:var(--radio);
+    margin-bottom:25px;
+}
+
+.controles input,
+.controles select{
+    flex:1;
+    min-width:180px;
+}
+
+/* GRID */
+
+.rejilla-tarjetas{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(270px,1fr));
+    gap:22px;
+}
+
+/* TARJETAS */
+
+.tarjeta-instrumento{
+    background:var(--color-superficie);
+    border:1px solid var(--color-borde);
+    border-radius:var(--radio);
+    overflow:hidden;
+    transition:var(--transicion);
+}
+
+.tarjeta-instrumento:hover{
+    transform:translateY(-4px);
+    border-color:var(--color-primario);
+}
+
+.tarjeta-instrumento img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    background:#111;
+}
+
+.tarjeta-instrumento .contenido{
+    padding:18px;
+}
+
+.tarjeta-instrumento h3{
+    margin-bottom:12px;
+    font-weight:600;
+}
+
+.tarjeta-instrumento p{
+    color:var(--color-texto-secundario);
+    font-size:.92rem;
+    margin-bottom:6px;
+}
+
+/* BOTONES TARJETA */
+
+.acciones-tarjeta{
+    display:flex;
+    gap:10px;
+    margin-top:18px;
+}
+
+.acciones-tarjeta button{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    transition:var(--transicion);
+}
+
+.btn-editar{
+    background:#ca8a04;
+}
+
+.btn-editar:hover{
+    background:#a16207;
+}
+
+.btn-eliminar{
+    background:#dc2626;
+}
+
+.btn-eliminar:hover{
+    background:#b91c1c;
+}
+
+/* DIALOG */
+
+dialog{
+    background:transparent;
+    border:none;
+    width:90%;
+    max-width:500px;
+
+}
+
+#tituloFormulario {
+    color: var(#a1a1aa);
+}
+dialog .tarjeta-formulario{
+    margin:0;
+}
+
+/* BIENVENIDA */
+
+.bienvenida{
+    background:var(--color-superficie);
+    border:1px solid var(--color-borde);
+    border-radius:var(--radio);
+    padding:60px;
+    text-align:center;
+    box-shadow:var(--sombra);
+}
+
+.bienvenida h2{
+    margin-bottom:15px;
+    font-size:2rem;
+    font-weight:600;
+}
+
+.bienvenida p{
+    color:var(--color-texto-secundario);
+}
+
+/* SCROLL */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#4b5563;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#202024;
+}
